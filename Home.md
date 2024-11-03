@@ -1,5 +1,5 @@
 
-<h1>Socket</h1>
+<h1>Atividade de Socket</h1>
 
 Esta é uma aplicação desenvolvida como parte de um projeto acadêmico na disciplina "Desenvolvimento de Sistemas II", ministrada pelo professor Gustavo Scalabrini Sampaio, no 3º semestre do curso de Sistemas de Informação da Universidade Presbiteriana Mackenzie. Esta disciplina foca na modelagem de software com o uso da UML (Unified Modeling Language), uma linguagem padrão para especificação, visualização e documentação de artefatos de software.
 
