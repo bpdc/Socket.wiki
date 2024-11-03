@@ -1,9 +1,9 @@
 
 <h1>Atividade de Socket</h1>
 
-Esta é uma aplicação desenvolvida como parte de um projeto acadêmico na disciplina "Desenvolvimento de Sistemas II", ministrada pelo professor Gustavo Scalabrini Sampaio, no 3º semestre do curso de Sistemas de Informação da Universidade Presbiteriana Mackenzie. Esta disciplina foca na modelagem de software com o uso da UML (Unified Modeling Language), uma linguagem padrão para especificação, visualização e documentação de artefatos de software.
+Esta é uma aplicação desenvolvida como parte de uma atividade acadêmica na disciplina "Comunicação de Dados", ministrada pelo professor Bruno Rodrigues, no 3º semestre do curso de Sistemas de Informação da Universidade Presbiteriana Mackenzie. Esta disciplina aborda a comunicação de dados entre sistemas, explorando como ocorre a troca de dados na internet.
 
-O **FinanceLog** foi criado para exemplificar e aplicar os conceitos de planejamento de software discutidos na disciplina. Esta aplicação tem como objetivo fornecer uma solução eficiente para o controle financeiro empresarial, facilitando o gerenciamento e a análise das finanças da sua empresa. Este documento compila toda a modelagem do software, incluindo diagramas e modelos desenvolvidos para atender aos requisitos do projeto.
+As aplicações de socket foram criadas para exemplificar e aplicar os conceitos de single thread e multi thread discutidos na disciplina. O objetivo é fornecer uma compreensão clara de como a comunicação entre processos pode ser realizada de forma eficiente em diversos cenários. Este documento compila uma breve explicação do assunto e a implementação das aplicações.
 
 > <h3>Dúvidas sobre a aplicação❓</h3>
 > Sinta-se à vontade para nos contatar pelos seguinte e-mail:
