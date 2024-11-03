@@ -9,7 +9,7 @@ As aplicações de socket foram criadas para exemplificar e aplicar os conceitos
 > Sinta-se à vontade para nos contatar pelos seguinte e-mail:
 > <br>
 > <br>
-> Beatriz Pimenta de Camargo - <a href="mailto:10428378@mackenzista.com.br">10428378@mackenzista.com.br</a> - RA: 10428378 <br>
+> Beatriz Pimenta de Camargo - <a href="mailto:10428378@mackenzista.com.br">beatriz@mackenzista.com.br</a> - RA: <br>
 ![channels4_banner](https://github.com/user-attachments/assets/1021f93c-13a9-486a-8c5c-80624679bb57)
 
 ## Sumário
