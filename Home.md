@@ -1,4 +1,3 @@
-
 <h1>Atividade de Socket</h1>
 
 Esta é uma aplicação desenvolvida como parte de uma atividade acadêmica na disciplina "Comunicação de Dados", ministrada pelo professor Bruno Rodrigues, no 3º semestre do curso de Sistemas de Informação da Universidade Presbiteriana Mackenzie. Esta disciplina aborda a comunicação de dados entre sistemas, explorando como ocorre a troca de dados na internet.
